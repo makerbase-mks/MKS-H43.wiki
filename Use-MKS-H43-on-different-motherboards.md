@@ -16,10 +16,10 @@ Configuration.h:
 #define LCD_SERIAL_PORT 2
 ```
  
-## Robin E3 V1.1
+## MKS Robin E3 V1.1
 Connection: 
 ```
-   MKS GEN_L V2.1 PA2 PA3 ------- MKS H43 Apdator-B ---------MKS H43
+   MKS Robin E3 V1.1 PA2 PA3 ------- MKS H43 Apdator-B ---------MKS H43
 ```
 Marlin Configuration:
 
