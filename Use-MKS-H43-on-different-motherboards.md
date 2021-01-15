@@ -1,7 +1,7 @@
 # Content
 - [MKS GEN_L](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#mks-gen_l)
-- [MKS Robin E3/E3D](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#mks-robin-e3-e3d)
-- [MKS SGEN_L/SKR V1.3](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#mks-sgen_l-skr-v13)
+- [MKS Robin E3/E3D](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#mks-robin-e3e3d)
+- [MKS SGEN_L/SKR V1.3](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#mks-sgen_lskr-v13)
 - [MKS Robin E3P V2.0](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#robin-e3p-v20)
 - [MKS SGEN_L V2.0](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#mks-sgen_l-v20)
 - [MKS ROBIN NANO V1.2/ V2.0](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#mks-robin-nano-v12-v20)
