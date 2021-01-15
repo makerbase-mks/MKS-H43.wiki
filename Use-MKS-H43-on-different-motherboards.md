@@ -5,13 +5,16 @@
 - [MKS Robin E3P V2.0](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#robin-e3p-v20)
 - [MKS SGEN_L V2.0](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#mks-sgen_l-v20)
 - [MKS ROBIN NANO V1.2/ V2.0](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#mks-robin-nano-v12-v20)
+- [MKS ROBIN NANO V3](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#mks-robin-nano-v3)
 - [Creality3D V1.1.4](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#creality3d-v114)
 
-## MKS GEN_L V2.1
+## MKS GEN_L
 Connection: 
 ```
-   MKS GEN_L V2.1 EXP1/EXP2 ------- MKS H43 Apdator-A ---------MKS H43
+   MKS GEN_L EXP1/EXP2 ------- MKS H43 Apdator-A ---------MKS H43
 ```   
+![](https://github.com/makerbase-mks/MKS-H43/blob/main/Images/H43_GEN_L.jpg)
+
 Marlin Configuration:
 
 Configuration.h: 
@@ -30,6 +33,8 @@ Connection:
 ```
    MKS Robin E3 V1.1 PA2 PA3 ------- MKS H43 Apdator-B ---------MKS H43
 ```
+![](https://github.com/makerbase-mks/MKS-H43/blob/main/Images/H43_ROBIN_E3_E3D.jpg)
+
 Marlin Configuration:
 
 Configuration.h: 
@@ -43,16 +48,20 @@ Configuration_adv.h:
 #define LCD_SERIAL_PORT 2
 ```
 
-## MKS SGEN_L V1.0 /SKR V1.3
+## MKS SGEN_L / SKR V1.3
 Connection: 
 ```
-MKS SGEN_L V1.0 /SKR V1.3 AUX ------- MKS H43 Apdator-B ---------MKS H43
+MKS SGEN_L / SKR V1.3 AUX ------- MKS H43 Apdator-B ---------MKS H43
 ```
+![](https://github.com/makerbase-mks/MKS-H43/blob/main/Images/H43_SGEN_L.jpg)
+![](https://github.com/makerbase-mks/MKS-H43/blob/main/Images/H43_SKR.jpg)
+
 Marlin Configuration:
 
 Configuration.h: 
 ```
 #define SERIAL_PORT -1
+#define SERIAL_PORT_2 1
 ```
 Configuration_adv.h:
 ```                      
@@ -64,6 +73,8 @@ Connection:
 ```
 Robin E3P V2.0 PA2 PA3 ------- MKS H43 Apdator-B ---------MKS H43
 ```
+![](https://github.com/makerbase-mks/MKS-H43/blob/main/Images/H43_ROBIN_E3P.jpg)
+
 Marlin Configuration:
 
 Configuration.h: 
@@ -77,27 +88,13 @@ Configuration_adv.h:
 //#define SDCARD_CONNECTION ONBOARD //Note: need to be blocked in pin file 
 ```
 
-## MKS SGEN_L V2.0
-Connection: 
-```
-MKS SGEN_L V2.0 AUX ------- MKS H43 Apdator-B ---------MKS H43
-```
-Marlin Configuration:
-
-Configuration.h:   
-```
-#define SERIAL_PORT -1
-```
-Configuration_adv.h:
-``` 
-#if HAS_DGUS_LCD
-#define LCD_SERIAL_PORT 0
-```
 ## MKS ROBIN NANO V1.2/ V2.0
 Connection: 
 ```
 MKS ROBIN NANO V1.2/ V2.0 serial port under the wifi module (need to solder header) ------- MKS H43 Apdator-B ---------MKS H43
 ```
+![](https://github.com/makerbase-mks/MKS-H43/blob/main/Images/H43_ROBIN_NANO_V1_V2.jpg)
+
 Marlin Configuration:
 
 Configuration.h:   
@@ -109,11 +106,33 @@ Configuration_adv.h:
 #if HAS_DGUS_LCD
 #define LCD_SERIAL_PORT 1
 ```
+
+## MKS ROBIN NANO V3
+Connection: 
+```
+MKS ROBIN NANO V3 serial3 ------- MKS H43 Apdator-B ---------MKS H43
+```
+![](https://github.com/makerbase-mks/MKS-H43/blob/main/Images/H43_ROBIN_NANO_V3.jpg)
+
+Marlin Configuration:
+
+Configuration.h:   
+```   
+#define SERIAL_PORT -1
+```
+Configuration_adv.h:
+```
+#if HAS_DGUS_LCD
+#define LCD_SERIAL_PORT 3
+```
+
 ## Creality3D V1.1.4
 Connection: 
 ```
 Creality3D V1.1.4 EXP1 ------- MKS H43 Apdator-B ---------MKS H43
 ```
+![](https://github.com/makerbase-mks/MKS-H43/blob/main/Images/H43_CREALITY3D_114.jpg)
+
 Marlin Configuration:
 
 Configuration.h:   
