@@ -1,4 +1,4 @@
-As we know, Marlin firmware supports 3 methods of leveling, MKS H43 can work with all of them.
+**As we know, Marlin firmware supports 3 methods of leveling, just config according origin Marlin, MKS H43 can work with all of them automatically.**
 # Manual leveling configuration
 If you don't enable any leveling method on Marlin firmware, the default method is manual leveling, the default leveling point is 5. On H43, you can click "Configuration" → "Manual leveling configuration" on the screen to perform leveling Point location configuration.
 # Grid leveling configuration
