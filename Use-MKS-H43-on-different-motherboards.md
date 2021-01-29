@@ -6,6 +6,7 @@
 - [MKS ROBIN NANO V1.2/ V2.0](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#mks-robin-nano-v12-v20)
 - [MKS ROBIN NANO V3](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#mks-robin-nano-v3)
 - [Creality3D V1.1.4](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#creality3d-v114)
+- [SKR mini E3/SKR E3 DIP](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#skr-mini-e3-skr-e3-dip)
 
 ## MKS GEN_L
 Connection: 
@@ -142,4 +143,22 @@ Configuration_adv.h:
 ```
 #if HAS_DGUS_LCD
 #define LCD_SERIAL_PORT 1
+```
+## SKR mini E3/SKR E3 DIP
+Connection: 
+```
+SKR mini E3/SKR E3 DIP EXP1 ------- MKS H43 Apdator-B ---------MKS H43
+```
+![](https://github.com/makerbase-mks/MKS-H43/blob/main/Images/H43_SKR_E3_DIP.jpg)
+
+Marlin Configuration:
+
+Configuration.h:   
+```   
+#define SERIAL_PORT 1
+```
+Configuration_adv.h:
+```
+#if HAS_DGUS_LCD
+#define LCD_SERIAL_PORT 2
 ```
