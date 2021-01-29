@@ -12,3 +12,4 @@ Welcome to the MKS-H43 wiki!
 - [Leveling on MKS H43](https://github.com/makerbase-mks/MKS-H43/wiki/Leveling-configuration)
 - [Filament runout configuration on H43](https://github.com/makerbase-mks/MKS-H43/wiki/Filament-runout-configuration)
 - [Work with MKS PWC——power off when printing finish](https://github.com/makerbase-mks/MKS-H43/wiki/Work-with-MKS-PWC%E2%80%94%E2%80%94power-off-when-printing-finish)
+- [Print pause position configuration](https://github.com/makerbase-mks/MKS-H43/wiki/Print-pause-position-configuration)
