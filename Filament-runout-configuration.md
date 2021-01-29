@@ -13,4 +13,5 @@ Config the common options on Marlin firmware source, find the DGUSDisplayDef.h f
 `#define MT_DET_1_PIN P1_23`
 
 * Set the filament runout detection level in the configuration item (false or true), eg:
- #define MT_DET_PIN_INVERTING false
+ 
+`#define MT_DET_PIN_INVERTING false`
