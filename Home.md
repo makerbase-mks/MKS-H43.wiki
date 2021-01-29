@@ -9,3 +9,4 @@ Welcome to the MKS-H43 wiki!
   - [MKS SGEN_L V2.0](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#mks-sgen_l-v20)
   - [MKS ROBIN NANO V1.2/ V2.0](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#mks-robin-nano-v12-v20)
   - [Creality3D V1.1.4](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#creality3d-v114)
+-[Leveling on MKS H43](https://github.com/makerbase-mks/MKS-H43/wiki/Leveling-configuration)
