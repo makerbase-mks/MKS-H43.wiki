@@ -15,3 +15,4 @@ Welcome to the MKS-H43 wiki!
 - [Print pause position configuration](https://github.com/makerbase-mks/MKS-H43/wiki/Print-pause-position-configuration)
 - [Work with Babystep](https://github.com/makerbase-mks/MKS-H43/wiki/Babystep-function)
 - [Work with Power-off-resume](https://github.com/makerbase-mks/MKS-H43/wiki/Power-off-resume-function)
+- [Enable sdcard detect on MKS GEN_L board](https://github.com/makerbase-mks/MKS-H43/wiki/Enable-sdcard-detect-on-MKS-GEN_L-board)
