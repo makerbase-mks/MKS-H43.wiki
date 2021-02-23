@@ -15,7 +15,6 @@ Welcome to the MKS-H43 wiki!
 - [Work with MKS PWC——power off when printing finish](https://github.com/makerbase-mks/MKS-H43/wiki/Work-with-MKS-PWC%E2%80%94%E2%80%94power-off-when-printing-finish)
 - [Print pause position configuration](https://github.com/makerbase-mks/MKS-H43/wiki/Print-pause-position-configuration)
 - [Work with Babystep](https://github.com/makerbase-mks/MKS-H43/wiki/Babystep-function)
-- [Blue Theme UI VS Green Theme UI](https://github.com/makerbase-mks/MKS-H43/wiki/Blue-Theme-UI-or-Green-Theme-UI)
-
 - [Work with Power-off-resume](https://github.com/makerbase-mks/MKS-H43/wiki/Power-off-resume-function)
 - [Enable sdcard detect on MKS GEN_L board](https://github.com/makerbase-mks/MKS-H43/wiki/Enable-sdcard-detect-on-MKS-GEN_L-board)
+- [Blue Theme UI VS Green Theme UI](https://github.com/makerbase-mks/MKS-H43/wiki/Blue-Theme-UI-or-Green-Theme-UI)
