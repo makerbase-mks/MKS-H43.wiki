@@ -1,5 +1,5 @@
 - [MKS-H43 wiki](Home)
-- Use MKS H43 on different motherboards
+- Use on different motherboards
   - [MKS GEN_L](Use-MKS-H43-on-different-motherboards#mks-gen_l)
   - [MKS Robin E3/E3D](Use-MKS-H43-on-different-motherboards#mks-robin-e3e3d)
   - [MKS SGEN_L/SKR V1.3](Use-MKS-H43-on-different-motherboards#mks-sgen_l--skr-v13)
@@ -10,11 +10,13 @@
   - [SKR mini E3/SKR E3 DIP](Use-MKS-H43-on-different-motherboards#skr-mini-e3skr-e3-dip)
 - [Leveling on MKS H43](Leveling-configuration)
 - [Filament runout configuration on H43](Filament-runout-configuration)
-- [Work with MKS PWC——power off when printing finish](Work-with-MKS-PWC%E2%80%94%E2%80%94power-off-when-printing-finish)
+- [Work with MKS PWC](Work-with-MKS-PWC%E2%80%94%E2%80%94power-off-when-printing-finish)
 - [Print pause position configuration](Print-pause-position-configuration)
 - [Work with Babystep](Babystep-function)
 - [Work with Power-off-resume](Power-off-resume-function)
-- [Enable sdcard detect on MKS GEN_L board](Enable-sdcard-detect-on-MKS-GEN_L-board)
 - [Blue Theme UI VS Green Theme UI](Blue-Theme-UI-or-Green-Theme-UI)
 - MKS Video
+  - [MKS H43 Overview](https://www.youtube.com/watch?v=wlw-sRKYfyU)
+  - [Use on Ender3 (Creality3D V1.1.4)](https://www.youtube.com/watch?v=UZPmis2KALk)
 - FAQ
+  - [Enable sdcard detect on MKS GEN_L board](Enable-sdcard-detect-on-MKS-GEN_L-board)
