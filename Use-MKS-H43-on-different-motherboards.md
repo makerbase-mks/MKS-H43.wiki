@@ -1,12 +1,13 @@
 # Content
 - [MKS GEN_L](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#mks-gen_l)
 - [MKS Robin E3/E3D](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#mks-robin-e3e3d)
-- [MKS SGEN_L/SKR V1.3](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#mks-sgen_l--skr-v13)
+- [MKS SGEN_L V1/V2](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#mks-sgen_l)
 - [MKS Robin E3P V2.0](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#robin-e3p-v20)
 - [MKS ROBIN NANO V1.2/ V2.0](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#mks-robin-nano-v12-v20)
 - [MKS ROBIN NANO V3](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#mks-robin-nano-v3)
 - [Creality3D V1.1.4](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#creality3d-v114)
 - [SKR mini E3/SKR E3 DIP](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#skr-mini-e3skr-e3-dip)
+- [SKR 1.3/SKR 1.4](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#skr-mini-e3skr-e3-dip)
 
 ## MKS GEN_L
 Connection: 
@@ -48,13 +49,12 @@ Configuration_adv.h:
 #define LCD_SERIAL_PORT 2
 ```
 
-## MKS SGEN_L / SKR V1.3
+## MKS SGEN_L
 Connection: 
 ```
-MKS SGEN_L / SKR V1.3 AUX ------- MKS H43 Apdator-B ---------MKS H43
+MKS SGEN_L V1/V2 AUX ------- MKS H43 Apdator-B ---------MKS H43
 ```
 ![](https://github.com/makerbase-mks/MKS-H43/blob/main/Images/H43_SGEN_L.jpg)
-![](https://github.com/makerbase-mks/MKS-H43/blob/main/Images/H43_SKR.jpg)
 
 Marlin Configuration:
 
@@ -68,6 +68,7 @@ Configuration_adv.h:
 #if HAS_DGUS_LCD
 #define LCD_SERIAL_PORT 0
 ```
+
 ## Robin E3P V2.0
 Connection: 
 ```
@@ -161,4 +162,24 @@ Configuration_adv.h:
 ```
 #if HAS_DGUS_LCD
 #define LCD_SERIAL_PORT 2
+```
+
+## SKR V1.4/ SKR V1.4
+Connection: 
+```
+SKR V1.4/ SKR V1.4 AUX ------- MKS H43 Apdator-B ---------MKS H43
+```
+![](https://github.com/makerbase-mks/MKS-H43/blob/main/Images/H43_SKR.jpg)
+
+Marlin Configuration:
+
+Configuration.h: 
+```
+#define SERIAL_PORT -1
+#define SERIAL_PORT_2 1
+```
+Configuration_adv.h:
+```                      
+#if HAS_DGUS_LCD
+#define LCD_SERIAL_PORT 0
 ```
