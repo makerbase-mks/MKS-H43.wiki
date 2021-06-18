@@ -7,7 +7,7 @@
 - [MKS ROBIN NANO V3](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#mks-robin-nano-v3)
 - [Creality3D V1.1.4](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#creality3d-v114)
 - [SKR mini E3/SKR E3 DIP](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#skr-mini-e3skr-e3-dip)
-- [SKR 1.3/SKR 1.4](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#skr-mini-e3skr-e3-dip)
+- [SKR 1.3/SKR 1.4](https://github.com/makerbase-mks/MKS-H43/wiki/Use-MKS-H43-on-different-motherboards#skr-v1314)
 
 ## MKS GEN_L
 Connection: 
