@@ -164,10 +164,10 @@ Configuration_adv.h:
 #define LCD_SERIAL_PORT 2
 ```
 
-## SKR V1.4/ SKR V1.4
+## SKR V1.3/1.4
 Connection: 
 ```
-SKR V1.4/ SKR V1.4 AUX ------- MKS H43 Apdator-B ---------MKS H43
+SKR V1.3/1.4 AUX ------- MKS H43 Apdator-B ---------MKS H43
 ```
 ![](https://github.com/makerbase-mks/MKS-H43/blob/main/Images/H43_SKR.jpg)
 
